@@ -5,7 +5,7 @@
     "CP2": "ok",
     "CP3": "ok",
     "CP4": "ok",
-    "CP5": "todo: TODO CP5: estimate_tau"
+    "CP5": "ok"
   },
   "starter_sha256": {
     "__init__.py": "8754b090e21a8198e5b31cacd53bcee3a65a0ff2e2ef552c547654eac282e226",
@@ -13,7 +13,20 @@
     "extrinsics.py": "58cc120856720409a5220feb76db2bfa05439dc67cd4f9c5ff0c2e9cb804b6a7",
     "frames.py": "4abba8cd91a8a63745cb01a031d1085369326b01446ca2092f8a4212f34bc169",
     "sensors.py": "b1f3a4187b408a8cbf441eea93c0cea172733bdbd23018f4ff97483c54aa2f73",
-    "timing.py": "2ab59db73c63f9287e415c8ad3252bb7dd597e8d7d5acdd20f28a40b8829b0cf"
+    "timing.py": "82a1567968111f0d1fa4815fb3443402fa9230be39ad3af1fc7d51334225182a"
   },
-  "log": "data/my_log"
+  "log": "data/my_log",
+  "evidence_sha256": {
+    "cp1_sensors.json": "01f8059613936088117ca5866a84308788a24e41862839c6e5f8e91af76a7582",
+    "cp2_camera.json": "f1ed95134b5682ba0a0eac658fc9c34fe477aeaee19ac4bae7173b68c9614d06",
+    "cp3_frames.json": "25b50034f42529e9803626616cc52901874fd216720216daed290f9f42347333",
+    "cp4_extrinsics.json": "0ee9bf5037e1fbcc39a385b1aa0c676dba68724834a7de90a2118543eb42ded4",
+    "calib_corrected.json": "3b4efcd28b98cfa3026dd21bfeb60306b741fa9af2856c6f1f5b1e7327d2caf2",
+    "cp5_time.json": "f22b19f95e1791ec8a4a208a615c6a6fe4e4146348190ca7b29aa52f861c6d9b",
+    "cp5_deskew.json": "65a48335d8425a3e7c49798e53478a51282c11bbdbfa5dabcefa7eee1ac8cbc0",
+    "fig_cp1_drift.png": "9a090908a92d7195463969ec4dad8682c9e61f3001c40964c958ad3e9b09e2e8",
+    "fig_cp4_du_vs_Z.png": "8d44f04833a160ed1c77579fe9d68e40d3f77d092417c75e112e752a399f407e",
+    "fig_cp5_cost.png": "205b6b2a178175692a03b1d4cc108ab26ed8eda036bc7043ddf93b15aefc535a",
+    "fig_cp5_deskew.png": "757040e2522349ce78b7573463c60dc7e47077b8cc00adf9d8510b2c17178414"
+  }
 }
