@@ -1,0 +1,21 @@
+{
+  "mshv": "2A202603974",
+  "window_start_s": 16.5,
+  "tau_estimate_camera_ms": 89.25,
+  "poles": {
+    "n_samples": 264,
+    "tau_xcorr_ms": 86.0,
+    "max_corr": 0.9986248915168248,
+    "tau_rmse_ms": 85.75,
+    "min_rmse_rad_s": 0.028829002301032376,
+    "diff_vs_camera_ms": -3.25
+  },
+  "wall": {
+    "n_samples": 44,
+    "tau_xcorr_ms": 100.0,
+    "max_corr": 0.990971155921565,
+    "tau_rmse_ms": 100.0,
+    "min_rmse_rad_s": 0.0722988052430036,
+    "diff_vs_camera_ms": 10.75
+  }
+}

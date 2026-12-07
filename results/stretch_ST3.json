@@ -1,0 +1,31 @@
+{
+  "true_intrinsics": {
+    "fx": 800.0,
+    "fy": 800.0,
+    "cx": 640.0,
+    "cy": 360.0,
+    "k1": -0.15
+  },
+  "strategies": {
+    "center": {
+      "n_trials": 15,
+      "n_views_per_trial": 12,
+      "noise_std_px": 0.25,
+      "reproj_rms_mean_px": 0.33858546362953684,
+      "fx_err_rmse_px": 59.38478740557598,
+      "fx_err_max_px": 111.15367585908825,
+      "fy_err_rmse_px": 59.467808283978805,
+      "k1_err_rmse": 0.04075805196926595
+    },
+    "full": {
+      "n_trials": 15,
+      "n_views_per_trial": 12,
+      "noise_std_px": 0.25,
+      "reproj_rms_mean_px": 0.34193088641944397,
+      "fx_err_rmse_px": 3.1855492414183053,
+      "fx_err_max_px": 6.162231212080997,
+      "fy_err_rmse_px": 3.2576080199236057,
+      "k1_err_rmse": 0.0011416767275634649
+    }
+  }
+}
